@@ -3,8 +3,9 @@
  
 ### 🔭 I’m currently working on
 - The scop project at 42 Paris
+- The HumanGl project from 42 Graphical Design branch !
 - A new project...
-- My very own portfolio !
+- - My very own portfolio !
 
 ### 🌱 I’m currently learning
 - Rust with Bevy on my own.
